@@ -32,6 +32,13 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# OAuth client credentials
+client_secret_*.json
+
+# Neon CLI project context
+.neon
 
 # vercel
 .vercel

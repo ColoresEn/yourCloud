@@ -1,53 +1,16 @@
 import { ThemeToggle } from "@/components/theme-toggle";
+import { services } from "@/lib/services";
+import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
-  Calendar,
   Cloud,
   Code2,
-  FileText,
-  HardDrive,
-  Image,
   LayoutDashboard,
   Lock,
   RefreshCw,
   Server,
-  Sheet,
-  Users,
 } from "lucide-react";
-
-const services = [
-  {
-    name: "Google Drive",
-    description: "Tus archivos, en tu servidor.",
-    icon: HardDrive,
-  },
-  {
-    name: "Google Docs",
-    description: "Documentos accesibles desde tu panel.",
-    icon: FileText,
-  },
-  {
-    name: "Google Sheets",
-    description: "Hojas de cálculo bajo tu control.",
-    icon: Sheet,
-  },
-  {
-    name: "Google Photos",
-    description: "Tu biblioteca de fotos, privada.",
-    icon: Image,
-  },
-  {
-    name: "Google Contacts",
-    description: "Contactos sincronizados contigo.",
-    icon: Users,
-  },
-  {
-    name: "Google Calendar",
-    description: "Tu agenda, en tu propia infraestructura.",
-    icon: Calendar,
-  },
-];
 
 const steps = [
   {
@@ -107,12 +70,12 @@ export default function Home() {
     <div className="min-h-screen bg-paper text-ink dark:bg-night dark:text-night-ink font-sans">
       <header className="sticky top-0 z-20 border-b border-line/80 bg-paper/90 backdrop-blur dark:border-night-line dark:bg-night/90">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4 lg:px-10">
-          <a href="#" className="flex items-center gap-2.5 text-ink dark:text-night-ink">
+          <Link href="/" className="flex items-center gap-2.5 text-ink dark:text-night-ink">
             <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-moss-soft text-moss dark:bg-night-moss-soft dark:text-night-moss">
               <Cloud className="h-5 w-5" />
             </span>
             <span className="text-xl font-semibold tracking-tight">yourCloud</span>
-          </a>
+          </Link>
 
           <nav className="hidden items-center gap-7 md:flex">
             <a
@@ -144,13 +107,13 @@ export default function Home() {
 
           <div className="flex items-center gap-3">
             <ThemeToggle />
-            <a
-              href="#empezar"
+            <Link
+              href="/auth/sign-in"
               className="inline-flex items-center gap-2 rounded-md bg-moss px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-moss-hover dark:bg-night-moss dark:text-[#10231B] dark:hover:bg-[#7FD6B1]"
             >
-              Empezar
+              Entrar
               <ArrowRight className="h-4 w-4" />
-            </a>
+            </Link>
           </div>
         </div>
       </header>
@@ -435,12 +398,12 @@ export default function Home() {
                     <Code2 className="h-4 w-4" />
                     Ver en GitHub
                   </a>
-                  <a
-                    href="#servicios"
+                  <Link
+                    href="/auth/sign-in"
                     className="inline-flex items-center gap-2 rounded-md border border-line-strong px-6 py-3.5 text-base font-medium text-ink transition-colors hover:bg-paper-warm dark:border-night-line dark:text-night-ink dark:hover:bg-night-surface-2"
                   >
-                    Ver servicios
-                  </a>
+                    Entrar al panel
+                  </Link>
                 </div>
               </div>
             </div>
