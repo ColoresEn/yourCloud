@@ -1,0 +1,123 @@
+{
+  "title": "Elige el mundo visual para tuCloud",
+  "question": "El sorteo asignó Estética PixelFed. ¿Mantenerlo, tomar una alternativa, o re-sortear?",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Estética PixelFed",
+      "kicker": "EL SORTEO",
+      "lineage": "PixelFed / fediverse photo-sharing",
+      "thesis": "Diseño limpio con grids de contenido que deja que los datos del usuario hablen.",
+      "palette": [
+        "#e1e1e1",
+        "#2c2c2c",
+        "#6c5ce7",
+        "#00d4aa"
+      ],
+      "materials": [
+        "grid clean",
+        "foco en contenido"
+      ],
+      "viewport": "Grid de servicios de Google con el dashboard en acción como hero.",
+      "risk": "Puede leerse como genérico si no hay diferenciación clara en la composición.",
+      "html": ".impeccable/mocks/decision/assigned.html"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Interfaz Mastodon",
+      "kicker": "IMPECCABLE'S PICK",
+      "lineage": "Mastodon / fediverse social",
+      "thesis": "3-columnas con personalización por instancia y usabilidad accesible.",
+      "palette": [
+        "#191b22",
+        "#ffffff",
+        "#6364ff",
+        "#563acc"
+      ],
+      "materials": [
+        "3-column layout",
+        "paleta personalizable"
+      ],
+      "viewport": "Layout de 3 columnas con timeline de servicios y panel de control.",
+      "risk": "También es la dirección donde más runs en esta categoría aterrizan.",
+      "html": ".impeccable/mocks/decision/model-pick.html"
+    },
+    {
+      "id": "challenger-zine",
+      "kind": "challenger",
+      "catalogId": "hand-drawn-zine-explainer",
+      "label": "Zine Explicativo",
+      "verdict": "competitive",
+      "lineage": "hand-drawn technical zine",
+      "thesis": "Explica el concepto como un amigo lo dibuja en una servilleta.",
+      "palette": [
+        "#f8f5e6",
+        "#1a1a1a",
+        "#ffeb3b",
+        "#ff69b4"
+      ],
+      "materials": [
+        "marker lettering",
+        "doodle arrows",
+        "mascot"
+      ],
+      "viewport": "Headline hand-lettered con diagrama doodle del flujo Google → tu VPS.",
+      "case": "Fusiona bien: el flujo técnico se explica fácilmente; pierde por poco en claridad.",
+      "risk": "Lee como nostalgia cuando no es audaz con el estilo hand-drawn.",
+      "html": ".impeccable/mocks/decision/challenger-zine.html",
+      "hero": "https://impeccable.style/worlds/cards/hand-drawn-zine-explainer-hero.webp"
+    },
+    {
+      "id": "challenger-nixie",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-nixie-laboratory-counter",
+      "label": "Contador Nixie",
+      "verdict": "declined",
+      "lineage": "nixie-tube laboratory counter",
+      "thesis": "Dígitos que brillan en tubos de vidrio - datos como plasma visible.",
+      "palette": [
+        "#1a1a1a",
+        "#ff6600",
+        "#cccccc"
+      ],
+      "materials": [
+        "neon glow",
+        "glass envelopes"
+      ],
+      "case": "Fusiona mal: los usuarios no se identifican con estética de laboratorio.",
+      "kept": "Compromiso ambiental total con la estética.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-nixie-laboratory-counter-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": false
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "El estándar de la categoría",
+    "thesis": "Lo que esta categoría envía, ejecutado impecablemente.",
+    "palette": [
+      "#ffffff",
+      "#111827",
+      "#2563eb"
+    ],
+    "materials": [
+      "grid limpio",
+      "product photography"
+    ],
+    "viewport": "El arreglo que un visitante espera, a craft completo.",
+    "risk": "Indistinguible de la competencia por diseño.",
+    "html": ".impeccable/mocks/decision/canon.html"
+  },
+  "steer": true
+}
