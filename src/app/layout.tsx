@@ -34,10 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           {children}
         </ThemeProvider>
-      {/* impeccable-live-start */}
-<script src="http://localhost:8400/live.js?token=03ef1bd7-0a53-4c5c-b24c-db0c005ad6d3"></script>
-{/* impeccable-live-end */}
-</body>
+      </body>
     </html>
   );
 }
